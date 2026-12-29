@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookHub Library</title>
+
+    <script>document.documentElement.classList.add("js");</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=10">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#home" class="brand">
+                <img src="book-logo.webp" alt="BookHub Library">
+            </a>
+
+            <nav>
+                <ul class="menu" id="menu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#books">Books</a></li>
+                    <li><a href="#contact">Contact us</a></li>
+                    <li><a href="#contact" class="btn-gold">Join Now</a></li>
+                    
+                </ul>
+            </nav>
+
+            <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ================= HOME ================= -->
+        <section class="hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="glow g1"></div>
+            <div class="glow g2"></div>
+
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <span class="eyebrow">Hi Welcome to BookHub Library!</span>
+
+                    <h1 class="hero-title"><span class="gold">BookHub</span> Library</h1>
+
+                    <p class="hero-sub">
+                        your online library for books, knowledge <br> and a better future
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#about" class="btn btn-blue">Explore More →</a>
+                        <a href="#contact" class="btn btn-ghost">Contact us</a>
+                    </div>
+
+                    <div class="socials">
+                        <a href="#" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="#" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href="#" aria-label="TikTok"><ion-icon name="logo-tiktok"></ion-icon></a>
+                    </div>
+                </div>
+
+                <div class="hero-side" aria-hidden="true">
+                    <div class="glass chip c1">
+                        <span class="chip-icon"><ion-icon name="book-outline"></ion-icon></span>
+                        <div><strong>Online Books</strong><small>Anytime, anywhere</small></div>
+                    </div>
+                    <div class="glass chip c2">
+                        <span class="chip-icon"><ion-icon name="headset-outline"></ion-icon></span>
+                        <div><strong>Audiobooks</strong><small>Listen on the go</small></div>
+                    </div>
+                    <div class="glass chip c3">
+                        <span class="chip-icon"><ion-icon name="library-outline"></ion-icon></span>
+                        <div><strong>Somali Collection</strong><small>Literature &amp; history</small></div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+        </section>
+
+       
+
+        <!-- ================= ABOUT ================= -->
+        <section class="section about" id="about">
+            <div class="container about-grid">
+
+                <div class="about-media reveal">
+                    <div class="frame">
+                        <img src="study-group.webp" alt="Reading at BookHub Library">
+                    </div>
+                    <div class="glass float-card">
+                        <strong>6+</strong>
+                        <span>Categories</span>
+                    </div>
+                </div>
+
+                <div class="about-copy">
+                    <span class="eyebrow reveal">Who we are</span>
+                    <h2 class="title reveal" style="--d:.08s">About <span class="gold">BookHub Library</span></h2>
+
+                    <p class="lead reveal" style="--d:.16s">
+                        Your online library for books, knowledge, and a better future.
+                    </p>
+
+                    <p class="reveal" style="--d:.24s">
+                        We believe that everyone deserves easy access to great books, no matter
+                        where they live or what they study. Our mission is to make reading
+                        simple, free, and enjoyable.
+                    </p>
+
+                    <p class="reveal" style="--d:.32s">
+                        From school textbooks and novels to self-development and science, our
+                        growing collection helps students, teachers, and book lovers learn
+                        something new every day.
+                    </p>
+
+                    <div class="stats reveal" style="--d:.4s">
+                        <div class="stat"><h3 data-count="9" data-suffix="+">9+</h3><span>Books</span></div>
+                        <div class="stat"><h3 data-count="20" data-suffix="+">20+</h3><span>Readers</span></div>
+                        <div class="stat"><h3 data-count="6" data-suffix="+">6+</h3><span>Categories</span></div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-blue reveal" style="--d:.48s">Join Us Today →</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= SERVICES ================= -->
+        <section class="section services" id="services">
+            <div class="container">
+
+                <div class="section-head">
+                    <span class="eyebrow reveal">What we offer</span>
+                    <h2 class="title reveal" style="--d:.08s">Our <span class="gold">Services</span></h2>
+                    <p class="reveal" style="--d:.16s">Everything you need to read, learn and grow, all in one place.</p>
+                </div>
+
+                <div class="grid">
+                    <article class="card reveal">
+                        <span class="num">01</span>
+                        <div class="icon"><ion-icon name="book-outline"></ion-icon></div>
+                        <h3>Online Books</h3>
+                        <p>Read thousands of books online, anytime and anywhere, from any device.</p>
+                    </article>
+
+                    <article class="card reveal" style="--d:.1s">
+                        <span class="num">02</span>
+                        <div class="icon"><ion-icon name="bookmarks-outline"></ion-icon></div>
+                        <h3>Borrow &amp; Reserve</h3>
+                        <p>Borrow your favourite books, return them on time and reserve new arrivals.</p>
+                    </article>
+
+                    <article class="card reveal" style="--d:.2s">
+                        <span class="num">03</span>
+                        <div class="icon"><ion-icon name="school-outline"></ion-icon></div>
+                        <h3>Study Resources</h3>
+                        <p>Textbooks, notes and past exams to help students and teachers succeed.</p>
+                    </article>
+
+                    <article class="card reveal">
+                        <span class="num">04</span>
+                        <div class="icon"><ion-icon name="headset-outline"></ion-icon></div>
+                        <h3>Audiobooks</h3>
+                        <p>Listen to great books on the go, whenever you cannot sit down to read.</p>
+                    </article>
+
+                    <article class="card reveal" style="--d:.1s">
+                        <span class="num">05</span>
+                        <div class="icon"><ion-icon name="library-outline"></ion-icon></div>
+                        <h3>Somali Collection</h3>
+                        <p>Discover Somali literature, poetry and history in one dedicated collection.</p>
+                    </article>
+
+                    <article class="card reveal" style="--d:.2s">
+                        <span class="num">06</span>
+                        <div class="icon"><ion-icon name="people-outline"></ion-icon></div>
+                        <h3>Reading Club</h3>
+                        <p>Join fellow readers, discuss books and take part in monthly reading events.</p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===Our Books==== -->
+         
+        <section class="section books" id="books">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="title">Our <span class="gold">Books</span></h2>
+                    <p>Pick a book from the shelf and start reading.</p>
+                </div>
+                <div class="book-filters"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="somali" aria-pressed="false">Somali</button><button type="button" data-filter="science" aria-pressed="false">Science</button><button type="button" data-filter="growth" aria-pressed="false">Self growth</button><button type="button" data-filter="money" aria-pressed="false">Money</button><button type="button" data-filter="novel" aria-pressed="false">Novels</button></div>
+                <div class="books-grid">
+                <article class="book-card" data-cat="somali">
+                    <div class="book-stage">
+                        <div class="cover" style="--c:#1f6f8b">
+                            <span>Hiddo Soomaaliyeed</span><small>Somali Language</small>
+                            <img src="images/Book1.jpg" alt="Hiddo Soomaaliyeed" onerror="this.remove()">
+                        </div>
+                    </div>
+                    <h3>Hiddo Soomaaliyeed</h3>
+                    <p>Somali Language</p>
+                    <a href="#">Read Book</a>
+                </article>
+                <article class="book-card" data-cat="somali">
+                    <div class="book-stage">
+                        <div class="cover" style="--c:#9a4a22">
+                            <span>The Last Nomad</span><small>Shugri Said Salh</small>
+                            <img src="images/Book2.jpg" alt="The Last Nomad" onerror="this.remove()">
+                        </div>
+                    </div>
+                    <h3>The Last Nomad</h3>
+                    <p>Shugri Said Salh</p>
+                    <a href="#">Read Book</a>
+                </article>
+                <article class="book-card" data-cat="science">
+                    <div class="book-stage">
+                        <div class="cover" style="--c:#1d2b53">
+                            <span>A Brief History of Time</span><small>Stephen Hawking</small>
+                            <img src="images/Book3.jpg" alt="A Brief History of Time" onerror="this.remove()">
+                        </div>
+                    </div>
+                    <h3>A Brief History of Time</h3>
+                    <p>Stephen Hawking</p>
+                    <a href="#">Read Book</a>
+                </article>
+                <article class="book-card" data-cat="growth">
+                    <div class="book-stage">
+                        <div class="cover" style="--c:#8a6d1d">
+                            <span>Atomic Habits</span><small>James Clear</small>
+                            <img src="images/Book4.jpg" alt="Atomic Habits" onerror="this.remove()">
+                        </div>
+                    </div>
+                    <h3>Atomic Habits</h3>
+                    <p>James Clear</p>
+                    <a href="#">Read Book</a>
+                </article>
+                <article class="book-card" data-cat="money">
+                    <div class="book-stage">
+                        <div class="cover" style="--c:#2f5d46">
+                            <span>The Psychology of Money</span><small>Morgan Housel</small>
+                            <img src="images/Book5.jpg" alt="The Psychology of Money" onerror="this.remove()">
+                        </div>
+                    </div>
+                    <h3>The Psychology of Money</h3>
+                    <p>Morgan Housel</p>
+                    <a href="#">Read Book</a>
+                </article>
+                <article class="book-card" data-cat="money">
+                    <div class="book-stage">
+                        <div class="cover" style="--c:#5b2a6e">
+                            <span>Rich Dad Poor Dad</span><small>Robert T. Kiyosaki</small>
+                            <img src="images/Book6.jpg" alt="Rich Dad Poor Dad" onerror="this.remove()">
+                        </div>
+                    </div>
+                    <h3>Rich Dad Poor Dad</h3>
+                    <p>Robert T. Kiyosaki</p>
+                    <a href="#">Read Book</a>
+                </article>
+                <article class="book-card" data-cat="novel">
+                    <div class="book-stage">
+                        <div class="cover" style="--c:#a8551b">
+                            <span>The Alchemist</span><small>Paulo Coelho</small>
+                            <img src="images/Book7.jpg" alt="The Alchemist" onerror="this.remove()">
+                        </div>
+                    </div>
+                    <h3>The Alchemist</h3>
+                    <p>Paulo Coelho</p>
+                    <a href="#">Read Book</a>
+                </article>
+                <article class="book-card" data-cat="money">
+                    <div class="book-stage">
+                        <div class="cover" style="--c:#7a2430">
+                            <span>Think and Grow Rich</span><small>Napoleon Hill</small>
+                            <img src="images/Book8.jpg" alt="Think and Grow Rich" onerror="this.remove()">
+                        </div>
+                    </div>
+                    <h3>Think and Grow Rich</h3>
+                    <p>Napoleon Hill</p>
+                    <a href="#">Read Book</a>
+                </article>
+                <article class="book-card" data-cat="growth">
+                    <div class="book-stage">
+                        <div class="cover" style="--c:#234e70">
+                            <span>The 7 Habits</span><small>Stephen R. Covey</small>
+                            <img src="images/Book9.jpg" alt="The 7 Habits" onerror="this.remove()">
+                        </div>
+                    </div>
+                    <h3>The 7 Habits</h3>
+                    <p>Stephen R. Covey</p>
+                    <a href="#">Read Book</a>
+                </article>
+                </div>
+            </div>
+        </section>
+
+<!-- ===Contact==== -->
+        <section class="section contact" id="contact">
+            <div class="container">
+
+                <div class="section-head">
+                    <span class="eyebrow reveal">Get in touch</span>
+                    <h2 class="title reveal" style="--d:.08s">Contact <span class="gold">Us</span></h2>
+                    <p class="reveal" style="--d:.16s">Have a question or want to join? Send us a message and we will reply soon.</p>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="info-list">
+                        <div class="info reveal">
+                            <span class="info-icon"><ion-icon name="location-outline"></ion-icon></span>
+                            <div><h4>Address</h4><p>Hargeisa | Somaliland</p></div>
+                        </div>
+
+                        <div class="info reveal" style="--d:.08s">
+                            <span class="info-icon"><ion-icon name="call-outline"></ion-icon></span>
+                            <div><h4>Phone</h4><p>+252 63 3352028</p></div>
+                        </div>
+
+                        <div class="info reveal" style="--d:.16s">
+                            <span class="info-icon"><ion-icon name="mail-outline"></ion-icon></span>
+                            <div><h4>Email</h4><p>bookhub45@gmail.com</p></div>
+                        </div>
+
+                        <div class="info reveal" style="--d:.24s">
+                            <span class="info-icon"><ion-icon name="time-outline"></ion-icon></span>
+                            <div><h4>Open Hours</h4><p>Sat - Thu: 8:00 AM - 6:00 PM</p></div>
+                        </div>
+                    </div>
+
+                    <div class="form reveal" style="--d:.1s">
+                        <div class="form-row">
+                            <input type="text" id="cName" placeholder="Your name">
+                            <input type="email" id="cEmail" placeholder="Your email">
+                        </div>
+                        <input type="text" id="cSubject" placeholder="Subject">
+                        <textarea id="cMessage" rows="5" placeholder="Your message"></textarea>
+                        <button type="button" id="cSend" class="btn btn-blue">Send Message →</button>
+                        <p class="form-msg" id="formMsg"></p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section rv-section" id="reviews">
+            <div class="container">
+                <h2 class="title">Reader <span class="gold">Reviews</span></h2>
+                <p class="rv-sub">What Our Readers Say</p>
+                <div class="rv-grid">
+                    <article class="rv"><img src="review1.webp" alt="Abdirahman Ali" loading="lazy"><h3>Abdirahman Ali</h3><b>★★★★★</b><p>“BookHub Library is an amazing platform. I found many helpful books!”</p><span>Student</span></article>
+                    <article class="rv"><img src="review2.webp" alt="Amina Mohamed" loading="lazy"><h3>Amina Mohamed</h3><b>★★★★★</b><p>“I love BookHub. It helps me learn, grow and achieve more.”</p><span>Reader</span></article>
+                    <article class="rv"><img src="review3.webp" alt="Mohamed Farah" loading="lazy"><h3>Mohamed Farah</h3><b>★★★★★</b><p>“The website is modern, easy to use and very helpful. Highly recommended!”</p><span>Student</span></article>
+                    <article class="rv"><img src="review4.webp" alt="Fadumo Hassan" loading="lazy"><h3>Fadumo Hassan</h3><b>★★★★★</b><p>“Excellent books and great service. Thank you BookHub!”</p><span>Reader</span></article>
+                </div>
+                <p class="rv-note">"Shared by our readers with permission"</p>
+            </div>
+        </section>
+
+        
+
+<!-- BOOKS SECTION -->
+
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <div class="f-brand">
+                <a href="#home" class="brand"><img src="book-logo.webp" alt="BookHub Library"></a>
+                <p>Your online library for books, knowledge and a better future.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="#" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="#" aria-label="TikTok"><ion-icon name="logo-tiktok"></ion-icon></a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="#services">Online Books</a></li>
+                    <li><a href="#services">Borrow &amp; Reserve</a></li>
+                    <li><a href="#services">Study Resources</a></li>
+                    <li><a href="#services">Audiobooks</a></li>
+                    <li><a href="#services">Somali Collection</a></li>
+                    <li><a href="#services">Reading Club</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contact Info</h4>
+                <ul class="f-contact">
+                    <li><ion-icon name="location-outline"></ion-icon> Hargeisa | Somaliland</li>
+                    <li><ion-icon name="call-outline"></ion-icon> +252 63 3352028</li>
+                    <li><ion-icon name="mail-outline"></ion-icon> bookhub45@gmail.com</li>
+                    <li><ion-icon name="time-outline"></ion-icon> Sat - Thu: 8:00 AM - 6:00 PM</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© 2026 <span class="gold">BookHub Library</span>. All rights reserved.</p>
+            <a href="#home" class="to-top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    <script src="script.js?v=10"></script>
+</body>
+</html>
